@@ -66,10 +66,10 @@ public class MemberService {
 
     @Transactional 
     public void deleteMember(Long id){  
-        if(!membershipPlanRepository.existsById(id)){ 
-            throw new MembershipPlanNotFoundException("No plan with id " + id); 
+        if(!memberRepository.existsById(id)){ 
+            throw new MemberNotFoundException("No plan with id " + id); 
         }
-        membershipPlanRepository.deleteById(id);
+        memberRepository.deleteById(id);
     }
     
 }
